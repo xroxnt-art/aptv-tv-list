@@ -339,21 +339,23 @@ https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 group-title="04｜香港",港台电视31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳视澳门 91
-https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8
+https://live5.tdm.com.mo/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳视葡文 92
-https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8
+https://live5.tdm.com.mo/ch2/ch2.live/playlist.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳门-Macau 96
-https://live3.tdm.com.mo/ch3/ch3.live/playlist.m3u8
+https://live5.tdm.com.mo/ch3/ch3.live/playlist.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳门体育 93
-https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
+https://live5.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳门综艺 95
-https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
+https://live5.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳门资讯 94
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+https://live5.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
+#EXTINF:-1 group-title="05｜澳门",澳门莲花卫视
+https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=a945820a5959d157046630081371ae92-49b054c137e1326928cbef7eb4a69e16&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
 #EXTINF:-1 group-title="06｜海外·华语",CGTN Arabic 国际台
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
 #EXTINF:-1 group-title="06｜海外·华语",CGTN Documentary 国际台
-https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 #EXTINF:-1 group-title="06｜海外·华语",CGTN French 国际台
 https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
 #EXTINF:-1 group-title="06｜海外·华语",CGTN Global Biz
@@ -363,7 +365,7 @@ https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFX
 #EXTINF:-1 group-title="06｜海外·华语",CGTN Spanish 国际台
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 #EXTINF:-1 group-title="06｜海外·华语",CGTN 国际台
-https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 group-title="06｜海外·华语",原住民族电视台 台湾
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 group-title="06｜海外·华语",台视新闻 台湾
