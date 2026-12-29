@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_lite.xml"
-# 电视总表 国内+海外 v10 分类版 2026-12-29｜海外扩充83台+新建俄白俄中亚外高加索奥葡组｜移除用户报播不了36台｜Atlas 每周巡检自动同步
+# 电视总表 国内+海外 v10 分类版 2026-12-29｜海外扩充83台+新建俄白俄中亚外高加索奥葡组｜移除用户报播不了38台｜Atlas 每周巡检自动同步
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 2
@@ -234,14 +234,10 @@ http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab47
 http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 #EXTINF:-1 group-title="03｜地方台",来宾综合
 http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
-#EXTINF:-1 group-title="03｜地方台",广安公共
-http://live1.gatv.com.cn:85/live/GGPD.m3u8
 #EXTINF:-1 group-title="03｜地方台",康巴卫视
 http://scgctvshow.sctv.com/hdlive/kangba/1.m3u8
 #EXTINF:-1 group-title="03｜地方台",达州公共
 http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel36/playlist.m3u8
-#EXTINF:-1 group-title="03｜地方台",达州综合
-http://m3u8.channellive.dzxw.net/cms/videos/nmip-media/channellive/channel35/playlist.m3u8
 #EXTINF:-1 group-title="03｜地方台",阿坝金川乡村
 http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
 #EXTINF:-1 group-title="03｜地方台",阿坝金川新闻综合
