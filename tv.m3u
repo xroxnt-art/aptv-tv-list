@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_lite.xml"
-# 电视总表 国内+海外 v5 分类版 2026-12-29｜央视/卫视/地方(112)/港澳 + 海外按国家分类｜Atlas 每周巡检自动同步
+# 电视总表 国内+海外 v6 分类版 2026-12-29｜央视/卫视/地方(127)/港澳 + 海外按国家分类｜Atlas 每周巡检自动同步
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 2
@@ -44,8 +44,8 @@ https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 group-title="02｜省级卫视",东方卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
-#EXTINF:-1 group-title="02｜省级卫视",东方卫视（百视通官方路）
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+#EXTINF:-1 group-title="02｜省级卫视",东方卫视4K（百视通官方路）
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 group-title="02｜省级卫视",云南卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 #EXTINF:-1 group-title="02｜省级卫视",兵团卫视
@@ -340,6 +340,36 @@ https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 #EXTINF:-1 group-title="03｜地方台",中国气象
 http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8
+#EXTINF:-1 group-title="03｜地方台",浙江好易购
+https://ali-m-l.cztv.com/channels/lantian/channel011/1080p.m3u8
+#EXTINF:-1 group-title="03｜地方台",之江纪录
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 group-title="03｜地方台",重庆新闻
+http://baidu.live.cqccn.com/__cl/cg:live/__c/CQTVNewsHD/__op/default/__f//index.m3u8
+#EXTINF:-1 group-title="03｜地方台",重庆科教
+http://baidu.live.cqccn.com/__cl/cg:live/__c/CQTVkejiaoHD/__op/default/__f//index.m3u8
+#EXTINF:-1 group-title="03｜地方台",重庆影视
+http://baidu.live.cqccn.com/__cl/cg:live/__c/cqyingshiHD/__op/default/__f//index.m3u8
+#EXTINF:-1 group-title="03｜地方台",重庆文体娱乐
+http://baidu.live.cqccn.com/__cl/cg:live/__c/cqwtylHD/__op/default/__f//index.m3u8
+#EXTINF:-1 group-title="03｜地方台",重庆少儿
+http://baidu.live.cqccn.com/__cl/cg:live/__c/cqseHD/__op/default/__f//index.m3u8
+#EXTINF:-1 group-title="03｜地方台",重庆时尚生活
+http://baidu.live.cqccn.com/__cl/cg:live/__c/cqssgwHD/__op/default/__f//index.m3u8
+#EXTINF:-1 group-title="03｜地方台",成都新闻综合
+https://cdn1.cditv.cn/cdtv1/CDTV1.flv/playlist.m3u8
+#EXTINF:-1 group-title="03｜地方台",成都经济资讯
+https://cdn1.cditv.cn/cdtv2/CDTV2.flv/playlist.m3u8
+#EXTINF:-1 group-title="03｜地方台",成都都市生活
+https://cdn1.cditv.cn/cdtv3/CDTV3.flv/playlist.m3u8
+#EXTINF:-1 group-title="03｜地方台",成都影视文艺
+https://cdn1.cditv.cn/cdtv4/CDTV4.flv/playlist.m3u8
+#EXTINF:-1 group-title="03｜地方台",成都公共
+https://cdn1.cditv.cn/cdtv5/CDTV5.flv/playlist.m3u8
+#EXTINF:-1 group-title="03｜地方台",成都少儿
+https://cdn1.cditv.cn/cdtv6/CDTV6.flv/playlist.m3u8
+#EXTINF:-1 group-title="03｜地方台",成都蓉城先锋
+https://cdn1.cditv.cn/dangjiaohigh/dangjiaoHigh.flv/playlist.m3u8
 #EXTINF:-1 group-title="04｜香港",HOY TV 77
 https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 #EXTINF:-1 group-title="04｜香港",HOY 国际财经台 76
