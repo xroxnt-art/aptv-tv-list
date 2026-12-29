@@ -472,10 +472,6 @@ http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
 https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8
 #EXTINF:-1 group-title="17｜海外·韩国",TBS Seoul
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:-1 group-title="17｜海外·韩国",TV Chosun
-#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
-#EXTINF:-1 group-title="17｜海外·韩国",TV Chosun 2
-#EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
 #EXTINF:-1 group-title="17｜海外·韩国",木浦 MBC
 http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8
 #EXTINF:-1 group-title="17｜海外·韩国",济州 MBC
@@ -540,25 +536,9 @@ https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="24｜备用源",Bloomberg TV Asia
 https://bloomberg.com/media-manifest/streams/asia.m3u8
-#EXTINF:-1 group-title="24｜备用源",CCTV-10 科教
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="24｜备用源",CCTV-13 新闻（IPv6）
-http://[2409:8087:7001:20:3::2]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226233/index.m3u8
-#EXTINF:-1 group-title="24｜备用源",CCTV-14 少儿
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTINF:-1 group-title="24｜备用源",CCTV-4 中文国际（欧洲）
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
-#EXTINF:-1 group-title="24｜备用源",四川卫视（备用）
-http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221225814/index.m3u8
-#EXTINF:-1 group-title="24｜备用源",天津卫视（备用）
-http://117.169.120.140:8080/live/hdtianjinstv/.m3u8
-#EXTINF:-1 group-title="24｜备用源",山东卫视（备用）
-http://117.169.120.140:8080/live/hdshandongstv/.m3u8
-#EXTINF:-1 group-title="24｜备用源",江苏卫视（备用）
-http://117.169.120.140:8080/live/hdjiangsustv/.m3u8
 #EXTINF:-1 group-title="24｜备用源",河北卫视（备用2）
 http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
 #EXTINF:-1 group-title="24｜备用源",浙江卫视（备用2）
 http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-#EXTINF:-1 group-title="24｜备用源",浙江卫视（备用）
-http://183.207.248.71/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv
