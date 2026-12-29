@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_lite.xml"
-# 电视总表 国内+海外 v7 分类版 2026-12-29｜用户国内实测打不开的20台已移除（文山/西安2/气象/重庆6/成都7/HOY3）｜Atlas 每周巡检自动同步
+# 电视总表 国内+海外 v7 分类版 2026-12-29｜用户国内实测打不开的24台已移除（文山/西安2/气象/重庆6/成都7/HOY3/港台32-35）｜Atlas 每周巡检自动同步
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 2
@@ -338,14 +338,6 @@ https://ali-m-l.cztv.com/channels/lantian/channel011/1080p.m3u8
 https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 group-title="04｜香港",港台电视31
 https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
-#EXTINF:-1 group-title="04｜香港",港台电视32
-https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
-#EXTINF:-1 group-title="04｜香港",港台电视33
-https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
-#EXTINF:-1 group-title="04｜香港",港台电视34
-https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
-#EXTINF:-1 group-title="04｜香港",港台电视35
-https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳视澳门 91
 https://live3.tdm.com.mo/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 group-title="05｜澳门",澳视葡文 92
