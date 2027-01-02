@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.pw/xmltv/epg_lite.xml"
-# 电视总表 国内+海外 v10 分类版 2026-12-29｜海外扩充83台+新建俄白俄中亚外高加索奥葡组｜移除用户报播不了38台｜Atlas 每周巡检自动同步
+# 电视总表 国内+海外 v11 分类版 2027-01-02｜周监控：移除三沙卫视（官方静态路404、无官方替代）｜新增吉尔吉斯斯坦UTRK系6台（官方域深验）｜Atlas 每周巡检自动同步
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 1
 https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV+ 2
@@ -38,8 +38,6 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 group-title="01｜央视 CCTV",CCTV-9 纪录
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
-#EXTINF:-1 group-title="02｜省级卫视",三沙卫视
-https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 #EXTINF:-1 group-title="02｜省级卫视",东南卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 group-title="02｜省级卫视",东方卫视
@@ -558,6 +556,18 @@ https://alpha.tv.online.tm/hls/ch001.m3u8
 https://alpha.tv.online.tm/hls/ch007.m3u8
 #EXTINF:-1 group-title="23｜海外·中亚",Yaslyk（土库曼斯坦）
 https://alpha.tv.online.tm/hls/ch002.m3u8
+#EXTINF:-1 group-title="23｜海外·中亚",UTRK（吉尔吉斯斯坦）
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
+#EXTINF:-1 group-title="23｜海外·中亚",Ala-Too 24（吉尔吉斯斯坦）
+https://stream.utrk.kg/tv/ala-too/playlist.m3u8
+#EXTINF:-1 group-title="23｜海外·中亚",Balastan（吉尔吉斯斯坦）
+https://stream.utrk.kg/tv/balastan/playlist.m3u8
+#EXTINF:-1 group-title="23｜海外·中亚",Madanyat（吉尔吉斯斯坦）
+https://stream.utrk.kg/tv/madanyat/playlist.m3u8
+#EXTINF:-1 group-title="23｜海外·中亚",Muzyka（吉尔吉斯斯坦）
+https://stream.utrk.kg/tv/muzyka/playlist.m3u8
+#EXTINF:-1 group-title="23｜海外·中亚",UTRK Sport（吉尔吉斯斯坦）
+https://stream.utrk.kg/tv/sport/playlist.m3u8
 #EXTINF:-1 group-title="24｜海外·外高加索",AzTV（阿塞拜疆）
 https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 group-title="24｜海外·外高加索",Baku TV（阿塞拜疆）
